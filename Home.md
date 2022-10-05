@@ -5,3 +5,5 @@ Welcome to the Syntax-Error wiki!
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
+- [Backend Routes](backend-routes)
+- [Frontend Routes and components](frontend-routes)
