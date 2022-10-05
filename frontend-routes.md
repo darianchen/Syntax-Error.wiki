@@ -1,0 +1,24 @@
+
+- ```/```
+   - ```Splash```
+- ```/login```
+   - ```SessionForm```
+- ```/signup```
+   - ```SessionForm```
+- ```/questions feed```
+   - ```QuestionIndex```
+      - ```QuestionIndexItem```
+- ```/users/:userId```
+   - ```ProfileComponent```
+   - ```QuestionsIndexForUser```
+      - ```QuestionsIndexForUserItem```
+   - ```AnsweredQuestionsIndexForUser```
+      - ```AnsweredQuestionsIndexForUserItem```
+   - ```FollowedQuestionsIndexForUser```
+      - ```FollowedQuestionsIndexForUserItem```
+- ```/questions/new```
+    - ```QuestionForm```
+- ```/questions/:questionId```
+    - ```QuestionShow```
+- ```/questions/:questionId/edit```
+    - ```QuestionForm```
