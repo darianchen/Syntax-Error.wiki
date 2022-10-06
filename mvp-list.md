@@ -2,7 +2,7 @@
 
 Syntax Error is full-stack Stack Overflow clone.
 
-(Syntax Error)[https://www.stackoverflow.com]
+[Syntax Error](https://www.stackoverflow.com)
 
 ### 1. Hosting on Heroku (10/10/2022)
 
