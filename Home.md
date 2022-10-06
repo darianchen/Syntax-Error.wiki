@@ -1,5 +1,7 @@
 Welcome to the Syntax-Error wiki!
 
+[Syntax Error](https://www.stackoverflow.com)
+
 # Syntax Error Design Documents
 
 - [MVP list](mvp-list)
