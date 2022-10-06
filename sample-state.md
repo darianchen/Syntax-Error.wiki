@@ -27,20 +27,20 @@
        1:{ 
          id: 1,
          views: 1000,
-         author_id: 1,
-         tag_ids: [1],
-         comment_ids: 1,
-         vote_ids: 1,
+         authorId: 1,
+         tagIds: [1],
+         commentIds: 1,
+         voteIds: 1,
          title: "How do you print something to the console on JavaScript?",
          body: "I have been stuck on this for over an hour!"
        },
        2: { 
          id: 2,
          views: 1000,
-         author_id: 2,
+         authorId: 2,
          tagIds: [1, 2],
-         comment_ids: 2,
-         vote_ids: 2,
+         commentIds: 2,
+         voteIds: 2,
          title: "Why is React so hard?",
          body: "I can't understand it at all!"
        }
@@ -48,18 +48,18 @@
    answers: {
        10: {
          id: 11,      
-         answerer_id: 2,
-         question_id: 1,
-         comment_ids: [5],
+         answererId: 2,
+         questionId: 1,
+         commentIds: [5],
          vote_ids: [3],
          body: "You just have to use console.log() dummy!"      
        },
        20: {
          id: 12,      
-         answerer_id: 3,
-         question_id: 2,
-         comment_ids: [6],
-         vote_ids: [4],
+         answererId: 3,
+         questionId: 2,
+         commentIds: [6],
+         voteIds: [4],
          body: "Cuz you aren't trying hard enough!"  
        }
    },
@@ -76,8 +76,8 @@
    taggings: {
        1: {
          id: 1,
-         tag_id: 1,
-         question_id: 1
+         tagId: 1,
+         questionId: 1
        }
    },
    badges: {
@@ -90,8 +90,8 @@
    user_badges: {
        1: {
          id: 1,
-         badge_id: 1,
-         user_id: 1
+         badgeId: 1,
+         userId: 1
        }
    },
    ui: {
