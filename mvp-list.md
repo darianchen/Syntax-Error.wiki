@@ -1,5 +1,9 @@
 # MVP List
 
+Syntax Error is full-stack Stack Overflow clone.
+
+(Syntax Error)[https://www.stackoverflow.com]
+
 ### 1. Hosting on Heroku (10/10/2022)
 
 ### 2. New account creation, login, and guest/demo login (10/08/2022, 2 days)
