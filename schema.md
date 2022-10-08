@@ -5,7 +5,7 @@
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `username`        |  string   | not null, indexed, unique |
+| `display_name`    |  string   | not null                  |
 | `email`           |  string   | not null, indexed, unique |
 | `bio`             |  text     |                           |
 | `reputation`      |  integer  | not null, default=0       |
@@ -13,7 +13,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many questions`
