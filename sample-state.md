@@ -102,7 +102,7 @@
      currentUserId: 1, 
    },
    errors: {
-     login: ["Incorrect username/password combination"]
+     login: ["Incorrect email/password combination"]
    }
 }
 ```
