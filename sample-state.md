@@ -3,21 +3,21 @@
   users: {
       1: {
         id: 1,
-        username: "Prashanth Chandrasekar",
+        displayName: "Prashanth Chandrasekar",
         email: "prashanthchandrasekar@example.com",
         bio: "Hello World!",
         reputation: 100                 
       },
       2: {
         id: 2,
-        username: "Alan Turing",
+        displayName: "Alan Turing",
         email: "alanturing@example.com",
         bio: "Computer science rocks!",
         reputation: 200                     
       },
       3: {
         id: 3,
-        username: "John von Neumann",
+        displayName: "John von Neumann",
         email: "johnvonneumann@example.com,
         bio: "I am a genius!",
         reputation: 700       
