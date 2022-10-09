@@ -7,7 +7,7 @@
 | `id`              |  integer  | not null, primary key     |
 | `display_name`    |  string   | not null                  |
 | `email`           |  string   | not null, indexed, unique |
-| `bio`             |  text     |                           |
+| `about_me`        |  text     |                           |
 | `reputation`      |  integer  | not null, default=0       |
 | `session_token`   |  string   | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
